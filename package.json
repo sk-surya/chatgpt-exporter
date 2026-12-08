@@ -13,6 +13,6 @@
     "version": "node scripts/sync-version.mjs && git add src/export-chatgpt.js README.md"
   },
   "devDependencies": {
-    "terser": "^5.36.0"
+    "terser": "^5.51.3"
   }
 }
